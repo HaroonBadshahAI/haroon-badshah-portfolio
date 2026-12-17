@@ -1,4 +1,5 @@
 import { projects, moreRepos } from "@/data/portfolio";
+import ProjectPreview from "./ProjectPreview";
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 
@@ -22,6 +23,7 @@ export default function Projects() {
         <div className="grid">
           {projects.map((p, i) => (
             <Reveal as="article" key={p.name} className="card">
+              <ProjectPreview name={p.name} live={p.live} preview={p.preview} repo={p.repo} />
               <p className="idx">/ 0{i + 1}</p>
               <h3>{p.name}</h3>
               <p>{p.description}</p>

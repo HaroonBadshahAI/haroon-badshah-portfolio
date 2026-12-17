@@ -1,4 +1,5 @@
 import { githubRepos } from "@/data/portfolio";
+import ProjectPreview from "./ProjectPreview";
 import Reveal from "./Reveal";
 import SectionHead from "./SectionHead";
 
@@ -24,11 +25,12 @@ export default function GitHubProjects() {
           >
             @HaroonBadshahAI
           </a>
-          , 59 public repos. Open one and read the code.
+          , 59 public repos. Press Live view to use the real site right inside the card, or open one and read the code.
         </SectionHead>
         <div className="grid">
           {githubRepos.map((r) => (
             <Reveal as="article" key={r.name} className="card">
+              <ProjectPreview name={r.name} live={r.live} preview={r.preview} repo={r.repo} />
               <p className="idx repo-name">{r.name}</p>
               <p>{r.description}</p>
               <div className="tags">

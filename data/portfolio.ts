@@ -3,6 +3,7 @@ export interface Project {
   description: string;
   tags: string[];
   live?: string;
+  preview?: string;
   repo: string;
 }
 
@@ -30,6 +31,7 @@ export interface GitHubRepo {
   language: string;
   stars: number;
   live?: string;
+  preview?: string;
   repo: string;
 }
 
@@ -98,6 +100,7 @@ export const projects: Project[] = [
       "Extract crisp UI screenshots from tutorial videos and turn them into animated Remotion motion graphics.",
     tags: ["TypeScript", "Remotion", "Video AI"],
     live: "https://frameflow-studio-hazel.vercel.app",
+    preview: "/projects/frameflow-studio.jpg",
     repo: "https://github.com/HaroonBadshahAI/frameflow-studio",
   },
   {
@@ -106,6 +109,7 @@ export const projects: Project[] = [
       "Upload a video and its script, get word-perfect animated captions synced to the voiceover. No AI required.",
     tags: ["TypeScript", "Captions", "Creator Tool"],
     live: "https://popcap.vercel.app",
+    preview: "/projects/popcap.jpg",
     repo: "https://github.com/HaroonBadshahAI/PopCap",
   },
   {
@@ -114,6 +118,7 @@ export const projects: Project[] = [
       "A free resume builder built with Google AI Studio — import an existing resume, edit it, restyle it with templates.",
     tags: ["TypeScript", "Google AI Studio"],
     live: "https://resume-craft-nine-beta.vercel.app",
+    preview: "/projects/resume-craft.jpg",
     repo: "https://github.com/HaroonBadshahAI/Resume-Craft",
   },
   {
@@ -122,6 +127,7 @@ export const projects: Project[] = [
       "Bring your images to life.",
     tags: ["TypeScript", "AI Images", "Motion"],
     live: "https://layerly-mu.vercel.app",
+    preview: "/projects/layerly.jpg",
     repo: "https://github.com/HaroonBadshahAI/Layerly",
   },
   {
@@ -242,6 +248,7 @@ export const githubRepos: GitHubRepo[] = [
     language: "TypeScript",
     stars: 0,
     live: "https://frameflow-studio-hazel.vercel.app",
+    preview: "/projects/frameflow-studio.jpg",
     repo: "https://github.com/HaroonBadshahAI/frameflow-studio",
   },
   {
@@ -250,7 +257,7 @@ export const githubRepos: GitHubRepo[] = [
       "Web-based video caption and animation platform: upload short videos and scripts, synchronize captions, customize text animations, preview in real time, export — without AI models or APIs.",
     language: "",
     stars: 0,
-    live: "https://captionstudio-eight.vercel.app",
+    // live URL captionstudio-eight.vercel.app returned 404 (checked 2026-12-18)
     repo: "https://github.com/HaroonBadshahAI/captionstudio",
   },
   {
@@ -260,6 +267,7 @@ export const githubRepos: GitHubRepo[] = [
     language: "TypeScript",
     stars: 0,
     live: "https://popcap.vercel.app",
+    preview: "/projects/popcap.jpg",
     repo: "https://github.com/HaroonBadshahAI/PopCap",
   },
   {
@@ -268,6 +276,7 @@ export const githubRepos: GitHubRepo[] = [
     language: "TypeScript",
     stars: 0,
     live: "https://resume-craft-nine-beta.vercel.app",
+    preview: "/projects/resume-craft.jpg",
     repo: "https://github.com/HaroonBadshahAI/Resume-Craft",
   },
   {
@@ -276,6 +285,7 @@ export const githubRepos: GitHubRepo[] = [
     language: "TypeScript",
     stars: 0,
     live: "https://layerly-mu.vercel.app",
+    preview: "/projects/layerly.jpg",
     repo: "https://github.com/HaroonBadshahAI/Layerly",
   },
   {
@@ -331,6 +341,7 @@ export const githubRepos: GitHubRepo[] = [
     language: "TypeScript",
     stars: 0,
     live: "https://haroon-badshah-portfolio.vercel.app",
+    preview: "/projects/haroon-badshah-portfolio.jpg",
     repo: "https://github.com/HaroonBadshahAI/haroon-badshah-portfolio",
   },
 ];
