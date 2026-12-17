@@ -14,7 +14,7 @@ export default function Journey() {
     >
       <div className="wrap">
         <SectionHead
-          num="03 — Journey"
+          num="04 — Journey"
           title={
             <>
               A journey

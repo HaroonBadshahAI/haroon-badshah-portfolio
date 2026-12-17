@@ -3,8 +3,7 @@ export default function Footer() {
     <footer>
       <div className="wrap">
         <span>
-          © 2026 Haroon Badshah · Axon Stream AI — Engineering What&apos;s
-          Next.
+          © 2026 Haroon Badshah · Full Stack AI Engineer
         </span>
         <span>Dubai, United Arab Emirates</span>
       </div>

@@ -11,7 +11,7 @@ const montserrat = Montserrat({
 });
 
 const description =
-  "Haroon Badshah — Full Stack & AI Engineer in Dubai, UAE. Founder of Axon Stream AI. I design and build intelligent systems that turn ideas into scalable experiences.";
+  "Haroon Badshah — Full Stack & AI Engineer in Dubai, UAE. I design and build intelligent systems that turn ideas into scalable experiences.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.haroonbuilds.com"),

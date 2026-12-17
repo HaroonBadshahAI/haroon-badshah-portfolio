@@ -4,10 +4,10 @@ import SectionHead from "./SectionHead";
 
 export default function Watch() {
   return (
-    <section id="watch">
+    <section id="youtube">
       <div className="wrap">
         <SectionHead
-          num="06 — Watch"
+          num="06 — YouTube Gallery"
           title={
             <>
               Watch.
@@ -16,21 +16,27 @@ export default function Watch() {
             </>
           }
         >
-          On AxonStreamAI every tutorial is a real build, start to finish — no
-          slides, no staged results. If it&apos;s on the channel, it actually
-          worked.
+          My AxonStreamAI tutorials — every video is a real build, start to
+          finish. No slides, no staged results. If it&apos;s on the channel,
+          it actually worked.
         </SectionHead>
         <div className="watch-grid">
           {videos.map((v) => (
             <Reveal
               as="a"
-              key={v.href}
+              key={v.id}
               className="vid"
               href={v.href}
               target="_blank"
               rel="noopener"
             >
               <div className="thumb">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`}
+                  alt={v.title}
+                  loading="lazy"
+                />
                 <span className="kind">{v.kind}</span>
                 <span className="play" />
               </div>

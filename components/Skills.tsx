@@ -7,7 +7,7 @@ export default function Skills() {
     <section id="skills">
       <div className="wrap">
         <SectionHead
-          num="04 — Skills"
+          num="05 — Skills"
           title={
             <>
               My tech

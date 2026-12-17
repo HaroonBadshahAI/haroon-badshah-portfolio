@@ -5,7 +5,7 @@ import About from "@/components/About";
 import Projects from "@/components/Projects";
 import Journey from "@/components/Journey";
 import Skills from "@/components/Skills";
-import Axon from "@/components/Axon";
+import GitHubProjects from "@/components/GitHubProjects";
 import Watch from "@/components/Watch";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
@@ -19,9 +19,9 @@ export default function Home() {
         <Marquee />
         <About />
         <Projects />
+        <GitHubProjects />
         <Journey />
         <Skills />
-        <Axon />
         <Watch />
         <Contact />
       </main>

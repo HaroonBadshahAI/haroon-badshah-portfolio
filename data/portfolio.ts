@@ -24,12 +24,17 @@ export interface SkillGroup {
   skills: { name: string; note: string }[];
 }
 
-export interface Capability {
-  title: string;
+export interface GitHubRepo {
+  name: string;
   description: string;
+  language: string;
+  stars: number;
+  live?: string;
+  repo: string;
 }
 
 export interface Video {
+  id: string;
   kind: string;
   title: string;
   description: string;
@@ -42,11 +47,12 @@ export interface LinkItem {
 }
 
 export const navLinks: LinkItem[] = [
-  { label: "JOURNEY", href: "#journey" },
-  { label: "PROJECTS", href: "#projects" },
   { label: "ABOUT", href: "#about" },
+  { label: "PROJECTS", href: "#projects" },
+  { label: "GITHUB", href: "#github" },
+  { label: "JOURNEY", href: "#journey" },
   { label: "SKILLS", href: "#skills" },
-  { label: "WATCH", href: "#watch" },
+  { label: "YOUTUBE", href: "#youtube" },
   { label: "CONNECT", href: "#connect" },
 ];
 
@@ -72,7 +78,7 @@ export const stats: Stat[] = [
     label: "Years of professional engineering — Laravel platforms to AI systems",
   },
   {
-    value: "57",
+    value: "59",
     label: "Public repositories on GitHub under HaroonBadshahAI",
   },
   {
@@ -80,7 +86,7 @@ export const stats: Stat[] = [
     label: "Projects on Vercel — tools, studios and production builds",
   },
   {
-    value: "118",
+    value: "129",
     label: "Subscribers on AxonStreamAI, learning AI tools that actually work",
   },
 ];
@@ -99,7 +105,7 @@ export const projects: Project[] = [
     description:
       "Upload a video and its script, get word-perfect animated captions synced to the voiceover. No AI required.",
     tags: ["TypeScript", "Captions", "Creator Tool"],
-    live: "https://pop-cap.vercel.app",
+    live: "https://popcap.vercel.app",
     repo: "https://github.com/HaroonBadshahAI/PopCap",
   },
   {
@@ -111,11 +117,11 @@ export const projects: Project[] = [
     repo: "https://github.com/HaroonBadshahAI/Resume-Craft",
   },
   {
-    name: "Layerly — Motion Studio",
+    name: "Layerly",
     description:
-      "Bring your images to life: an AI motion studio for turning stills into animated scenes.",
+      "Bring your images to life.",
     tags: ["TypeScript", "AI Images", "Motion"],
-    live: "https://layerly-motion-studio.vercel.app",
+    live: "https://layerly-mu.vercel.app",
     repo: "https://github.com/HaroonBadshahAI/Layerly",
   },
   {
@@ -152,16 +158,16 @@ export const moreRepos: LinkItem[] = [
     label: "CaptionStudio",
     href: "https://github.com/HaroonBadshahAI/captionstudio",
   },
-  { label: "All 57 repos →", href: "https://github.com/HaroonBadshahAI" },
+  { label: "All 59 repos →", href: "https://github.com/HaroonBadshahAI" },
 ];
 
 export const timeline: TimelineItem[] = [
   {
     when: "2025 — Present",
-    title: "Founder & AI Systems Engineer · Axon Stream AI",
+    title: "Founder · Axon Stream AI",
     where: "Dubai, United Arab Emirates",
     description:
-      "Founded a UAE-registered software and AI studio: custom software, AI agent development & orchestration, systems integration, and cloud infrastructure. Also building AxonStreamAI — real AI tool tutorials, filmed start to finish.",
+      "Founded Axon Stream AI, a UAE-registered software and AI company in Dubai. Also creating AxonStreamAI — real AI tool tutorials, filmed start to finish.",
   },
   {
     when: "2023 — 2025",
@@ -220,37 +226,118 @@ export const skillGroups: SkillGroup[] = [
       { name: "ERP Systems", note: "custom-built" },
       { name: "SaaS Products", note: "end to end" },
       { name: "Vercel", note: "62 projects" },
-      { name: "GitHub", note: "57 public repos" },
+      { name: "GitHub", note: "59 public repos" },
       { name: "Video & Motion", note: "Remotion · captions" },
     ],
   },
 ];
 
-export const capabilities: Capability[] = [
+// Verified via GitHub API (HaroonBadshahAI), 2026-12-18: real names,
+// descriptions, languages, stars and homepages.
+export const githubRepos: GitHubRepo[] = [
   {
-    title: "Software Development",
+    name: "frameflow-studio",
     description:
-      "Custom applications, web platforms, APIs — modular, scalable architecture.",
+      "Extract crisp UI screenshots from tutorial videos, turn them into animated Remotion motion graphics with free local voice-over, and split long videos into MP4 clips.",
+    language: "TypeScript",
+    stars: 0,
+    live: "https://frameflow-studio-hazel.vercel.app",
+    repo: "https://github.com/HaroonBadshahAI/frameflow-studio",
   },
   {
-    title: "Artificial Intelligence",
+    name: "captionstudio",
     description:
-      "AI integration, intelligent automation, agent development & orchestration.",
+      "Web-based video caption and animation platform: upload short videos and scripts, synchronize captions, customize text animations, preview in real time, export — without AI models or APIs.",
+    language: "",
+    stars: 0,
+    live: "https://captionstudio-eight.vercel.app",
+    repo: "https://github.com/HaroonBadshahAI/captionstudio",
   },
   {
-    title: "Systems Integration",
+    name: "PopCap",
     description:
-      "Platform connectivity, data exchange, cross-platform workflows.",
+      "Upload a video and its script, and get word-perfect animated captions synced to the voiceover. No AI required.",
+    language: "TypeScript",
+    stars: 0,
+    live: "https://popcap.vercel.app",
+    repo: "https://github.com/HaroonBadshahAI/PopCap",
   },
   {
-    title: "Cloud & Infrastructure",
+    name: "Resume-Craft",
+    description: "Building Resume Craft App Using Google AI Studio.",
+    language: "TypeScript",
+    stars: 0,
+    live: "https://resume-craft-nine-beta.vercel.app",
+    repo: "https://github.com/HaroonBadshahAI/Resume-Craft",
+  },
+  {
+    name: "Layerly",
+    description: "Bring your images in to life.",
+    language: "TypeScript",
+    stars: 0,
+    live: "https://layerly-mu.vercel.app",
+    repo: "https://github.com/HaroonBadshahAI/Layerly",
+  },
+  {
+    name: "gemini-4-neon-3d-game-benchmark",
     description:
-      "Cloud applications, deployment automation, distributed systems.",
+      "Real-world Gemini 4 Neon coding evaluation: Kurogane III, a 3D fighting game built with AI. Includes source code, original prompts, gameplay, and development results.",
+    language: "TypeScript",
+    stars: 0,
+    live: "https://gemini-4-neon-3d-game-benchmark.vercel.app",
+    repo: "https://github.com/HaroonBadshahAI/gemini-4-neon-3d-game-benchmark",
+  },
+  {
+    name: "ai-orchestra-builder-studio",
+    description: "AI Orchestra Builder Studio.",
+    language: "TypeScript",
+    stars: 1,
+    repo: "https://github.com/HaroonBadshahAI/ai-orchestra-builder-studio",
+  },
+  {
+    name: "ai-dom-tutor-complete",
+    description:
+      "Multilingual AI-powered browser extension that provides real-time DOM tutoring with voice guidance and visual tooltips.",
+    language: "TypeScript",
+    stars: 0,
+    repo: "https://github.com/HaroonBadshahAI/ai-dom-tutor-complete",
+  },
+  {
+    name: "antigravity-property-crm",
+    description:
+      "Modern real estate CRM platform built with React, TypeScript, Tailwind CSS, and Prisma. Property listings, lead management, AI recommendations, mortgage calculator, and a blog engine.",
+    language: "TypeScript",
+    stars: 0,
+    repo: "https://github.com/HaroonBadshahAI/antigravity-property-crm",
+  },
+  {
+    name: "uae-ai-kiosk",
+    description:
+      "UAE Government Service Center AI Kiosk — NestJS + Next.js + Playwright RPA + LiteLLM + WebSockets monorepo.",
+    language: "TypeScript",
+    stars: 0,
+    repo: "https://github.com/HaroonBadshahAI/uae-ai-kiosk",
+  },
+  {
+    name: "3D-Portfolio",
+    description: "3D-Portfolio.",
+    language: "TypeScript",
+    stars: 0,
+    repo: "https://github.com/HaroonBadshahAI/3D-Portfolio",
+  },
+  {
+    name: "haroon-badshah-portfolio",
+    description: "This portfolio — built with Next.js.",
+    language: "TypeScript",
+    stars: 0,
+    live: "https://haroon-badshah-portfolio.vercel.app",
+    repo: "https://github.com/HaroonBadshahAI/haroon-badshah-portfolio",
   },
 ];
 
 export const videos: Video[] = [
   {
+    id: "4IDaj2LrU4s",
     kind: "Tutorial",
     title: "Google Pomelli — Complete Tutorial",
     description:
@@ -258,16 +345,41 @@ export const videos: Video[] = [
     href: "https://www.youtube.com/watch?v=4IDaj2LrU4s",
   },
   {
+    id: "8h26opwfhAY",
     kind: "Tutorial",
-    title: "How I Built a FREE Animation Studio with Claude AI",
-    description: "A complete animation workflow, built and shown step by step.",
-    href: "https://www.youtube.com/watch?v=nQLgWyBS6mw",
+    title:
+      "Gemini Skills Tutorial: Build Your First AI Skill in 5 Minutes (Free, No Coding)",
+    description: "Create your first Gemini Skill, step by step.",
+    href: "https://www.youtube.com/watch?v=8h26opwfhAY",
   },
   {
-    kind: "Short",
-    title: "Two AI Agents, One Terminal — Axel.md",
-    description: "Agents collaborating in a single terminal session.",
-    href: "https://youtube.com/shorts/LUez1C7EMDk",
+    id: "fdLNcObPFV8",
+    kind: "Build",
+    title: "I Built a Fighting Game with Gemini in 3 Minutes (No Coding)",
+    description: "Kurogane III — a 3D fighting game built with Gemini.",
+    href: "https://www.youtube.com/watch?v=fdLNcObPFV8",
+  },
+  {
+    id: "kjoxVOzFHek",
+    kind: "Tutorial",
+    title:
+      "Google Stitch Tutorial: Design a Full Landing Page in 4 Minutes (Free)",
+    description: "Design interfaces with Google Stitch, start to finish.",
+    href: "https://www.youtube.com/watch?v=kjoxVOzFHek",
+  },
+  {
+    id: "9PgZsEJYyVU",
+    kind: "Tutorial",
+    title: "Build an Animated Website with ChatGPT in 7 Minutes (No Coding)",
+    description: "An animated website, built with ChatGPT on camera.",
+    href: "https://www.youtube.com/watch?v=9PgZsEJYyVU",
+  },
+  {
+    id: "nQLgWyBS6mw",
+    kind: "Build",
+    title: "I Built a Free AI Animation Studio with Claude in 6 Minutes (No Code)",
+    description: "A complete animation workflow, built and shown step by step.",
+    href: "https://www.youtube.com/watch?v=nQLgWyBS6mw",
   },
 ];
 
@@ -276,5 +388,4 @@ export const socials: LinkItem[] = [
   { label: "GitHub", href: "https://github.com/HaroonBadshahAI" },
   { label: "YouTube", href: "https://www.youtube.com/@AxonStreamAI" },
   { label: "Instagram", href: "https://www.instagram.com/haroon_badshah_ai/" },
-  { label: "Axon Stream AI", href: "https://axonstream.ai" },
 ];

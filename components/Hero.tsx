@@ -51,7 +51,7 @@ export default function Hero() {
             <b>5+ years</b> experience
           </span>
           <span>
-            Founder — <b>Axon Stream AI</b>
+            <b>59</b> public GitHub repos
           </span>
         </div>
       </div>

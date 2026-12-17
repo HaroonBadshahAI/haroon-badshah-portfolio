@@ -20,8 +20,8 @@ export default function Contact() {
           An AI platform, a SaaS product, a Laravel system that needs to grow
           up — or a collaboration for the channel. One email starts it.
         </p>
-        <a className="mail" href="mailto:hello@axonstream.ai">
-          hello@axonstream.ai
+        <a className="mail" href="mailto:badshah.dev@outlook.com">
+          badshah.dev@outlook.com
         </a>
         <div className="socials">
           {socials.map((s) => (
